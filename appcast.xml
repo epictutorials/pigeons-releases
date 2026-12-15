@@ -3,6 +3,24 @@
     <channel>
         <title>Pigeons</title>
         <item>
+            <title>1.0.1</title>
+            <pubDate>Wed, 16 Dec 2026 09:41:38 +1300</pubDate>
+            <sparkle:fullReleaseNotesLink>https://epicmedia.nz/pigeons/releases/</sparkle:fullReleaseNotesLink>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>Version History, in Check for Updates, could open its web page behind the Pigeons window. It now opens in front.</li>
+</ul>
+]]></description>
+            <enclosure url="https://epictutorials.github.io/pigeons-releases/Pigeons-1.0.1-35.dmg" length="10755417" type="application/octet-stream" sparkle:edSignature="DT87WR2Owme35QupyQ1o89P/ussHa1uCPAgvDOdHmjLRqrN0hhXoKZOaXYSnxzAi6NG8VHimDi0BD+EDLB4QDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://epictutorials.github.io/pigeons-releases/Pigeons35-34.delta" sparkle:deltaFrom="34" length="545166" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BhN4QScEEul1oLjaH1okSrfdTllKy5hnbRt21DOl7xqN4a31Ik3jXaMVzcoqzqUYOUDvB4FTe6ruw22yegIQCw=="/>
+                <enclosure url="https://epictutorials.github.io/pigeons-releases/Pigeons35-33.delta" sparkle:deltaFrom="33" length="547546" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/A8kz0SNwbErT8S8GwZZG9sNBkmgvPpBMMYF8BulwHg0iAgHOq/5hlXdr/VCsfAtnZH6SwWuq9zjmq1uVmfoBg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0</title>
             <pubDate>Wed, 16 Dec 2026 09:15:59 +1300</pubDate>
             <sparkle:fullReleaseNotesLink>https://epicmedia.nz/pigeons/releases/</sparkle:fullReleaseNotesLink>
