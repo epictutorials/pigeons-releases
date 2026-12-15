@@ -4,6 +4,18 @@
         <title>Pigeons</title>
         <item>
             <title>1.0</title>
+            <pubDate>Wed, 16 Dec 2026 09:15:59 +1300</pubDate>
+            <sparkle:fullReleaseNotesLink>https://epicmedia.nz/pigeons/releases/</sparkle:fullReleaseNotesLink>
+            <sparkle:version>34</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://epictutorials.github.io/pigeons-releases/Pigeons-1.0-34.dmg" length="10744700" type="application/octet-stream" sparkle:edSignature="pmTZfhU90Z5E7XwQq1hq3sRPT+W+wY0Vsd1rCtOwCFNlRSL9fmmWXjW0zddhz9NdM8CQkQgJpejIBvtezBD3AQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://epictutorials.github.io/pigeons-releases/Pigeons34-33.delta" sparkle:deltaFrom="33" length="39126" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3qzq6dXs99T92dMi4+4Rhq4ry2Uj9pOLVzy0zlTXpOx+7D2CtK0/wYFFVI8dIv2Yrqzm4DawmP8u0xAzYjh9BA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Wed, 16 Dec 2026 08:34:47 +1300</pubDate>
             <sparkle:fullReleaseNotesLink>https://epicmedia.nz/pigeons/releases/</sparkle:fullReleaseNotesLink>
             <sparkle:version>33</sparkle:version>
