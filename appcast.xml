@@ -13,6 +13,11 @@
             <sparkle:deltas>
                 <enclosure url="https://epictutorials.github.io/pigeons-releases/Pigeons34-33.delta" sparkle:deltaFrom="33" length="39126" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3qzq6dXs99T92dMi4+4Rhq4ry2Uj9pOLVzy0zlTXpOx+7D2CtK0/wYFFVI8dIv2Yrqzm4DawmP8u0xAzYjh9BA=="/>
             </sparkle:deltas>
+            <description><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>Settings now says correctly what exported diagnostics can include: the name of a file, if replacing that file goes wrong.</li>
+</ul>
+]]></description>
         </item>
         <item>
             <title>1.0</title>
